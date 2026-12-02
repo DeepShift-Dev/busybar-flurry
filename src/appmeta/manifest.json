@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "io.github.deepshift-dev.globe",
+  "name": "Flurry",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "Six snow globes in a row. Press Start to shake one, harder with each press; the wheel slides to the next.",
+  "author": "DeepShift-Dev"
+}

@@ -1,0 +1,60 @@
+{
+  "format_version": 1,
+  "version": 3,
+  "fields": {
+    "brightness": {
+      "type": "enum",
+      "label": "Brightness",
+      "description": "Night is for a dark room.",
+      "options": [
+        { "value": "bright", "label": "Bright" },
+        { "value": "dim", "label": "Dim" },
+        { "value": "night", "label": "Night" }
+      ],
+      "default": "bright"
+    },
+    "between": {
+      "type": "enum",
+      "label": "Between shakes",
+      "description": "Flakes: one flake drifts down now and then. Snowing: soft snow all the time. Still: nothing moves.",
+      "options": [
+        { "value": "flake", "label": "Flakes" },
+        { "value": "snow", "label": "Snowing" },
+        { "value": "still", "label": "Still" }
+      ],
+      "default": "flake"
+    },
+    "auto": {
+      "type": "enum",
+      "label": "Shake by itself",
+      "description": "A gentle shake every 15 minutes or every hour, with no sound and no lights. It is not counted.",
+      "options": [
+        { "value": "0", "label": "Never" },
+        { "value": "15", "label": "15 min" },
+        { "value": "60", "label": "Hourly" }
+      ],
+      "default": "0"
+    },
+    "sound": {
+      "type": "boolean",
+      "label": "Shake sound",
+      "default": true
+    },
+    "lights": {
+      "type": "boolean",
+      "label": "Shake lights",
+      "default": true,
+      "description": "On: the status lights blink ice blue once on each shake, brighter for a harder shake."
+    },
+    "show_tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "options": [
+        { "value": "once", "label": "Once" },
+        { "value": "always", "label": "Always" }
+      ],
+      "default": "once"
+    }
+  }
+}
